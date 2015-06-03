@@ -5,4 +5,4 @@ Welcome to the algorithm repository ("the repository") of the Fundamental Instru
 - Higher level of visibility
 - New "collaborative circles" to address common challenges
 
-In short - by sharing algorithms, data, and other accessible content (collectively, "intellectual property"), NEON teams and external working group members can adopt, adapt, and learn from each other. Access and use of the repository, including use and adaptation of intellectual property are subject to the terms of use set forth below.
+In short - by sharing algorithms, data, and other accessible content (collectively, "intellectual property"), NEON teams and external working group members can adopt, adapt, and learn from each other. Access and use of the repository, including use and adaptation of intellectual property are subject to the **[terms of use](https://github.com/NEONInc/NEON-FIU-algorithm/wiki/0-Terms-of-use)** set forth below.
