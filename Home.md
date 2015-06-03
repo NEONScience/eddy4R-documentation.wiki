@@ -7,7 +7,7 @@ Welcome to the algorithm repository ("the repository") of the Fundamental Instru
 
 In short - by sharing algorithms, data, and other accessible content (collectively, "intellectual property"), NEON teams and external working group members can adopt, adapt, and learn from each other. Access and use of the repository, including use and adaptation of intellectual property are subject to the terms of use set forth below.
 
-# Terms of use NEON FIU algorithm repository
+# Terms of use
 
 2015-01-16
 
@@ -47,7 +47,7 @@ To obtain access to the repository, the enrollee is required to accept this agre
 
 _I, >>NAME OF THE ENROLLEE<< accept the terms of use of the NEON FIU algorithm repository dated 2015-01-16; and request access to the NEON FIU algorithm repository._
 
-## Suggested amendments for next version of terms of use
+## Suggested amendments for next version
 
 - Manage process: Enrolled user intends to use others code in publication, packaging, re-licensing...
 	- Use Github issue tracker to announce intent  
