@@ -5,7 +5,7 @@ Welcome to the algorithm repository ("the repository") of the Fundamental Instru
 - Higher level of visibility
 - New "collaborative circles" to address common challenges
 
-In short - by sharing algorithms, data, and other accessible content (collectively, "intellectual property"), NEON teams and external working group members can adopt, adapt, and learn from each other. Access and use of the repository, including use and adaptation of intellectual property are subject to the terms of use set forth below.
+In short - by sharing algorithms, data, and other accessible content (collectively, "intellectual property"), NEON teams and external working group members can adopt, adapt, and learn from each other. To provide a clear frame of reference for building on and leveraging each other’s work, access and use of the repository, including use and adaptation of intellectual property are subject to the terms of use set forth below.
 
 # Terms of use dated 2015-01-16
 
