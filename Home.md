@@ -15,7 +15,9 @@ David Durden **[ddurden@neoninc.org](mailto:ddurden@neoninc.org)**
 
 Stefan Metzger **[smetzger@neoninc.org](mailto:smetzger@neoninc.org)**
 
-Derek Smith **[dsmith@neoninc.org](mailto:dsmith@neoninc.org)**
+Cove Sturtevant **[csturtevant@neoninc.org](mailto:csturtevant@neoninc.org)**
+
+Natchaya Pingintha-Durden **[ndurden@neoninc.org](mailto:ndurden@neoninc.org)**
 
 ##Agreement
 
