@@ -11,13 +11,13 @@ In short - by sharing algorithms, data, and other accessible content (collective
 
 ##Repository maintainers
 
-David Durden **[ddurden@neoninc.org](mailto:ddurden@neoninc.org)**
+David Durden **[ddurden@battelleecology.org](mailto:ddurden@battelleecology.org)**
 
-Stefan Metzger **[smetzger@neoninc.org](mailto:smetzger@neoninc.org)**
+Stefan Metzger **[smetzger@battelleecology.org](mailto:smetzger@battelleecology.org)**
 
-Cove Sturtevant **[csturtevant@neoninc.org](mailto:csturtevant@neoninc.org)**
+Cove Sturtevant **[csturtevant@battelleecology.org](mailto:csturtevant@battelleecology.org)**
 
-Natchaya Pingintha-Durden **[ndurden@neoninc.org](mailto:ndurden@neoninc.org)**
+Natchaya Pingintha-Durden **[ndurden@battelleecology.org](mailto:ndurden@battelleecology.org)**
 
 ##Agreement
 
