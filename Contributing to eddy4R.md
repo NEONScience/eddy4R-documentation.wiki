@@ -4,12 +4,12 @@ Contents:
 2. [Github Forking Workflow](#Github-Forking-Workflow)
 3. [Travis-CI](#Travis-CI)
 
-#DevOps Approach
+# DevOps Approach
 
 
 
 
-##Github Issue Tracker
+# Github Issue Tracker
 
 
 [[/img/eddies.gif| "eddies"]]
@@ -18,10 +18,10 @@ The suite of eddy4R packages are used to process eddy-covariance data.
 
 [[/img/eddy-covariance.gif| "eddy-covariance"]]
 
-##Github Forking Workflow
+# Github Forking Workflow
 
 
-##Travis-CI
+# Travis-CI
 
 - Travis-CI documentation for building and testing an R project: https://docs.travis-ci.com/user/languages/r/
 - eddy4R implementation:
