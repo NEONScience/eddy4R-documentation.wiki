@@ -40,8 +40,9 @@ The suite of eddy4R packages are used to process eddy-covariance data.
 
 [[/img/Contributing to eddy4R/Travis-CI_3.png| "Travis-CI tests implemented in Github"]]
 
-    - Once, accounts are activated you should see them in My Repositories tab. The NEONScience/NEON-FIU-algorithm master repo should already be activated. If you want to test your updates prior to sending a pull request, you should activate your fork (e.g. ddurden/NEON-FIU-algorithm-ddurden).
+  - Once, accounts are activated you should see them in My Repositories tab. The NEONScience/NEON-FIU-algorithm master repo should already be activated. If you want to test your updates prior to sending a pull request, you should activate your fork (e.g. ddurden/NEON-FIU-algorithm-ddurden).
     
     [[/img/Contributing to eddy4R/Travis-CI_4.png| "Travis-CI tests implemented in Github"]]
-    
+  
+  - Considering you have only 100 free builds, it's suggested that you make some changes to testing settings. These can be found by clicking "More options" ==> "Settings". The most important settings are under "General", I suggest requiring a .yml file be present to build, turn off build branch updates, and turn off build pull request updates (see below for my configuration).
     
