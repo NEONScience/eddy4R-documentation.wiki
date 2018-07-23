@@ -9,7 +9,7 @@ Contents:
 
 
 
-#Github Issue Tracker
+##Github Issue Tracker
 
 
 [[/img/eddies.gif| "eddies"]]
@@ -18,15 +18,15 @@ The suite of eddy4R packages are used to process eddy-covariance data.
 
 [[/img/eddy-covariance.gif| "eddy-covariance"]]
 
-#Github Forking Workflow
+##Github Forking Workflow
 
 
-#Travis-CI
+##Travis-CI
 
-	- Travis-CI documentation for building and testing an R project: https://docs.travis-ci.com/user/languages/r/
-	- eddy4R implementation:
-		- Travis-CI tests the eddy4R docker build process, including installation of dependencies and R-package builds, and runs the gold file regression test (flow.test.gold.eddy.R) to ensure changes to the code base do not impact the resulting output (unless expected and verified, which would include an update to the reference gold file).
-		- The NEON-FIU-algorithm master repo is currently set to perform testing on all pull requests made to the repo, and the results of the test will be displayed on the pull request github page (see image below). Green checks indicate the pull request passed testing, and red x's indicate a failed test.
+- Travis-CI documentation for building and testing an R project: https://docs.travis-ci.com/user/languages/r/
+- eddy4R implementation:
+	- Travis-CI tests the eddy4R docker build process, including installation of dependencies and R-package builds, and runs the gold file regression test (flow.test.gold.eddy.R) to ensure changes to the code base do not impact the resulting output (unless expected and verified, which would include an update to the reference gold file).
+	- The NEON-FIU-algorithm master repo is currently set to perform testing on all pull requests made to the repo, and the results of the test will be displayed on the pull request github page (see image below). Green checks indicate the pull request passed testing, and red x's indicate a failed test.
 		
 		[[/img/Contributing to eddy4R/Travis-CI_1.png| "Travis-CI tests implemented in Github"]]
 
