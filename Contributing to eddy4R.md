@@ -19,6 +19,9 @@ Contents:
 
 # eddy4R Branching Model
 
+  [[/img/Contributing to eddy4R/branch_diagram.png| "eddy4R branching in Github"]]
+
+	- The eddy4R branching model follows the principles outlined in ["A successful Git branching model"] (https://nvie.com/posts/a-successful-git-branching-model/?) described by Vincent Driessen
 	- New feature release process
 		- Open the NEONScience/NEON-FIU-algorithm git project
 		- Create new release branch from /deve (e.g. `git checkout -b 0.3.0`) then push to NEONScience/eddy4r-deve repo (e.g. `git push -u origin 0.3.0`) 
