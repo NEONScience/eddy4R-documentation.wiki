@@ -21,49 +21,49 @@ Contents:
 
 	- New feature release process
 		- Open the NEONScience/NEON-FIU-algorithm git project
-		- Create new release branch from /deve (e.g. git checkout -b 0.3.0) then push to NEONScience/eddy4r-deve repo (e.g. git push -u origin 0.3.0) 
+		- Create new release branch from /deve (e.g. `git checkout -b 0.3.0`) then push to NEONScience/eddy4r-deve repo (e.g. `git push -u origin 0.3.0`) 
 		- copy dock/eddy4R-base/Dockerfile to root directory, commit, push
-		- release from release branch (e.g., 0.3.0) with release tag (e.g., 0.3.0-rc1)
-	- bug fixes from release branch (e.g., 0.3.0)
-		- check out branch "/fixDesc" (e.g., fixEcseNa) in personal fork (e.g. ddurden/NEON-FIU-algorithm-ddurden) from target release branch (e.g., git checkout -b upstream/0.3.0 fixDesc)
-		- Push bug fix branch "/fixDesc" to github fork (git push -u origin fixDesc)
+		- release from release branch (e.g., `0.3.0`) with release tag (e.g., `0.3.0-rc1`)
+	- bug fixes from release branch (e.g., `0.3.0`)
+		- check out branch "/fixDesc" (e.g., fixEcseNa) in personal fork (e.g. ddurden/NEON-FIU-algorithm-ddurden) from target release branch (e.g., `git checkout -b upstream/0.3.0 fixDesc`)
+		- Push bug fix branch "/fixDesc" to github fork (`git push -u origin fixDesc`)
 		- resolve bug and test in branch "/fixDesc"
-		- pull request from branch "/fixDesc" into the release branch (e.g. "0.3.0")
+		- pull request from branch "/fixDesc" into the release branch (e.g. `0.3.0`)
 			- resolve conflicts (there shouldn't be any, unless another bug-fix was pulled in first)
 			- perform Travis-CI test; further corrections if test fails
 			- once Travis-CI successful, merge
-			- make new release candidate (e.g., 0.3.0-rc2)
-		- subsequent pull request from release branch "/0.3.0" into branch "/deve"
+			- make new release candidate (e.g., `0.3.0-rc2`)
+		- subsequent pull request from release branch `0.3.0` into branch `deve`
 			- resolve conflicts
 			- perform Travis-CI test; further corrections if test fails
 			- once Travis-CI successful AND new base image build completed on Dockerhub, merge
 			- in /deve, copy dock/eddy4R-deve/Dockerfile to root directory, commit, push
 		- delete branch "/fixDesc"
-	- Once the release is stable make the final release from "/master"
-		- pull request from release branch "/0.3.0" to "/master" 
+	- Once the release is stable make the final release from `master`
+		- pull request from release branch `0.3.0` to `master` 
 		- perform Travis-CI test; further corrections if test fails
 		- once Travis-CI successful, merge
-		- make official release (e.g., 0.3.0)
-	- bug fixes from tagged/final release (e.g., 0.3.0) 
-		- In personal fork (e.g. ddurden/NEON-FIU-algorithm-ddurden)
-		- check out branch "/fixDesc" from target release (e.g., 0.3.0)
-			- git fetch --all --tags --prune
-			- git tag
-			- git checkout -b tags/0.3.0 fixDesc
-			- git push -u origin fixDesc
-		- resolve bug and test in branch "/fixDesc"
-		- pull request from branch "/fixDesc" into the NEONScience/NEON-FIU-algorithm/master 
+		- make official release (e.g., `0.3.0`)
+	- bug fixes from tagged/final release (e.g., `0.3.0`) 
+		- In personal fork (e.g. `ddurden/NEON-FIU-algorithm-ddurden`)
+		- check out branch `fixDesc` from target release (e.g., `0.3.0`)
+			 ````git fetch --all --tags --prune
+			 git tag
+			 git checkout -b tags/0.3.0 fixDesc
+			 git push -u origin fixDesc````
+		- resolve bug and test in branch `fixDesc`
+		- pull request from branch `fixDesc` into the NEONScience/NEON-FIU-algorithm/master 
 			- resolve conflicts (there shouldn't be any, unless another bug-fix was pulled in first)
 			- perform Travis-CI test; further corrections if test fails
 			- once Travis-CI successful, merge
-			- make new official release (e.g., 0.3.1)
-		- subsequent pull request from branch "/master" into branch "/deve"
-			- [merging from branch "/master" instead of from branch "/fix": in this way branch "/deve" always has the same commit history as branch "/master", incl. merge commits]
+			- make new official release (e.g., `0.3.1`)
+		- subsequent pull request from branch `master` into branch `deve`
+			- [merging from branch `master` instead of from branch `fix`: in this way branch `deve` always has the same commit history as branch `master`, incl. merge commits]
 			- resolve conflicts
 			- perform Travis-CI test; further corrections if test fails
 			- once Travis-CI successful AND new base image build completed on Dockerhub, merge
-			- in /deve, copy dock/eddy4R-deve/Dockerfile to root directory, commit, push
-delete branch "/fixDesc"
+			- in `deve`, copy `dock/eddy4R-deve/Dockerfile` to root directory, commit, push
+delete branch `fixDesc`
 
 # Travis-CI
 
