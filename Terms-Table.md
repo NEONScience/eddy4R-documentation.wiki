@@ -78,3 +78,5 @@
 |corr |	correlation | |		
 |cp |	Specific heat capacity at constant pressure		| |
 |crit |	criterion |	|	for use such as in stopping criterion for an iteration |
+|cros |	Cross ||		For use such as cross-correlation. See: auto
+|cstv |	Consecutive ||	
