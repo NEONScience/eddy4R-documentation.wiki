@@ -80,3 +80,6 @@
 |crit |	criterion |	|	for use such as in stopping criterion for an iteration |
 |cros |	Cross ||		For use such as cross-correlation. See: auto
 |cstv |	Consecutive ||	
+|cum |	Cumulative | |		
+|curr|	Current	||	Unit type
+|cv	||specific heat capacity at constant volume|
