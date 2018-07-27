@@ -7,9 +7,9 @@
 | abl |	atmospheric boundary layer | | |
 |abs |	Absolute (value) | ||		
 |acc |	Acceleration |	m s-2 | |	
-|agl |	Above ground level | |	|	
-|agr |	Aggregate |		For use such as in aggregating from hourly to daily timescale |
-|air |	air	|	For example to distinguish air temperature tempAir from sonic temperature tempSoni |
+|agl | 	Above ground level  |	|	
+|agr |	Aggregate | |		For use such as in aggregating from hourly to daily timescale |
+|air |	air	| |	For example to distinguish air temperature tempAir from sonic temperature tempSoni |
 |airc |	Aircraft | |		
 |alb |	Albedo	| |	
 |alg |	Algorithm	|	For use such as in algorithm name NameAlg |
