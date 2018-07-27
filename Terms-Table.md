@@ -1,9 +1,13 @@
-| code | description |	Units |	Comment |
+ code | description |	Units |	Comment 
 
 | ------------- | ------------- | ------------- |
 
-| 00 … 9999 |	Numerical identifiers | |		
-|abl |	atmospheric boundary layer | |		
+ 00 … 9999 |	Numerical identifiers | 		
+abl |	atmospheric boundary layer | 
+
+
+
+		
 |abs |	Absolute (value) | |		
 |acc |	Acceleration	m s-2 | |	
 |agl |	Above ground level | |		
