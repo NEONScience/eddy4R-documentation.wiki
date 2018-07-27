@@ -82,4 +82,4 @@
 |cstv |	Consecutive ||	
 |cum |	Cumulative | |		
 |curr|	Current	||	Unit type
-|cv	||specific heat capacity at constant volume|
+|cv	| specific heat capacity at constant volume| ||
