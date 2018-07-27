@@ -10,9 +10,9 @@
 #Terms Table
 
 | code | description |	Units |	Comment 
-| ------------- | ------------- | ------------- |
-| 00 … 9999 |	Numerical identifiers | 	|	
-| abl |	atmospheric boundary layer | |
+| ------------- | ------------- | ------------- | ------------- |
+| 00 … 9999 |	Numerical identifiers | |	|	
+| abl |	atmospheric boundary layer | | |
 
 
 
