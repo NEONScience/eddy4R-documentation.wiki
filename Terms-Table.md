@@ -22,18 +22,18 @@
 |arch |	Archive | |		
 |asl |	Above sea level | |		
 |asrp |	absorptance | |		
-|atm |	atmosphere |	Also a unit of measurement |
-|atto |	atto |	a = 1·10-18	Unit prefix |
+|atm |	atmosphere | |	Also a unit of measurement |
+|atto |	atto |	a = 1·10-18 |	Unit prefix |
 |attr |	attribute(s) | |		
 |aux |	Auxiliary | |		
-|auto |	Auto, automatic, automation |		For use such as auto-correlation. SEE: cros |
+|auto |	Auto, automatic, automation | |		For use such as auto-correlation. SEE: cros |
 |avel |	Angular velocity |	rad s-1 |	
 |az |	Azimuth angle |		
-|bad |	bad	|	Not acceptable/bad |
-|bar |	bar |	Unit of measurement |
-|baro |	barometric |		For use such as barometric pressure |
+|bad |	bad	|	| Not acceptable/bad |
+|bar |	bar |	| Unit of measurement |
+|baro |	barometric |	|	For use such as barometric pressure |
 |base |	base	| |	
-|Basc|	Basic	|	For use in basic vs. expanded data package |
+|Basc|	Basic	|	| For use in basic vs. expanded data package |
 |bgn |	begin |		For use such as in the beginning of a stretch of time, space  SEE: strt USE: bgn |
 |bias |	statistical measure of location such as differences of mean, median, mode	| 	for use such as in descriptive statistics: bias, precision, root-mean-square deviation…; not equal to ofst, which is used in regression analysis |
 |bin |	Binning method |	|  	
