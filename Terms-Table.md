@@ -34,48 +34,48 @@
 |baro |	barometric |	|	For use such as barometric pressure |
 |base |	base	| |	
 |Basc|	Basic	|	| For use in basic vs. expanded data package |
-|bgn |	begin |		For use such as in the beginning of a stretch of time, space  SEE: strt USE: bgn |
-|bias |	statistical measure of location such as differences of mean, median, mode	| 	for use such as in descriptive statistics: bias, precision, root-mean-square deviation…; not equal to ofst, which is used in regression analysis |
+|bgn |	begin |		| For use such as in the beginning of a stretch of time, space  SEE: strt USE: bgn |
+|bias |	statistical measure of location such as differences of mean, median, mode	| 	 |for use such as in descriptive statistics: bias, precision, root-mean-square deviation…; not equal to ofst, which is used in regression analysis |
 |bin |	Binning method |	|  	
-|bld |	build |		For use such as in Git or Docker builds. In case of Docker used to distinguish from an image resulting from commits |
-|blk |	black |		The color black | |
-|body |	body |		For use such as in body coordinate system |
+|bld |	build |		 | For use such as in Git or Docker builds. In case of Docker used to distinguish from an image resulting from commits |
+|blk |	black |		| The color black | |
+|body |	body |		 | For use such as in body coordinate system |
 |bou |	Boundary layer | |		
-|br86 |	Brock (1986) |		reference to a specific de-spiking algorithm |
-|brk |	break |		As in, e.g., break point |
+|br86 |	Brock (1986) |	|	reference to a specific de-spiking algorithm |
+|brk |	break |	 |	As in, e.g., break point |
 |btw |	between |	|	
 |cal |	Calibration	| |	
-|calc |	Calculation	|	For example, time that a process/calculation starts TimeCalc |
-|cart |	Cartesian coordinate representation |		For example, unit circle representation of a polar angle (see pol) |
+|calc |	Calculation	| |	For example, time that a process/calculation starts TimeCalc |
+|cart |	Cartesian coordinate representation |	 |	For example, unit circle representation of a polar angle (see pol) |
 |ccat |	Concatenate	| |	
-|cell |	Cell	 |	For use such as in grid cell |
-|cels |	Celsius	degree C |	Unit of measurement |
+|cell |	Cell	 | |	For use such as in grid cell |
+|cels |	Celsius	degree C | |	Unit of measurement |
 |cfgr |	configure/configuration	| |	
-|char |	Character	|	Data type |
+|char |	Character	| |	Data type |
 |clas |	Class	| |	
-|clst |	Closest	|	The closest value or nearest neighboring value. |
+|clst |	Closest	| |	The closest value or nearest neighboring value. |
 |cmbd |	combined, combination	| |	
 |cnpy |	Canopy	| |	
 |cnst |	Constant | |		
-|cnti |	centi |	c = 1·10-2	Unit prefix |
+|cnti |	centi |	c = 1·10-2	| Unit prefix |
 |co2 |	Carbon dioxide	| |	
-|coef |	Coefficient	|	for use such as in regression; standard use for n-order polynomials: coef00 (offset), coef01 (first power), …, coef0n; for multi-variate regression: e.g. coefOfst, coefAngPtch, coefAngRoll |
+|coef |	Coefficient	| |	for use such as in regression; standard use for n-order polynomials: coef00 (offset), coef01 (first power), …, coef0n; for multi-variate regression: e.g. coefOfst, coefAngPtch, coefAngRoll |
 |col |	Column | |		
-|cold |	Cold	|	For use such as opposite to warm surface patches, temperatures |
+|cold |	Cold	|	| For use such as opposite to warm surface patches, temperatures |
 |com |	combination	 | |	
-|copy |	copy |		To copy |
-|cmd |	command	 |	For use, e.g. as system command |
-|cmt |	commit	|	For use such as in Git or Docker commits. In case of Docker used to distinguish from an image built from a Dockerfile |
-|cmpl |	complete	|	Done, completed, finished |
-|cntn |	Content(s)	|	Contents of e.g. a file or message |
-|cntr |	Centered |		As in a windowing function. |
-|comb |	combine |		Combine/merge  |
+|copy |	copy |		| To copy |
+|cmd |	command	 |	| For use, e.g. as system command |
+|cmt |	commit	|	| For use such as in Git or Docker commits. In case of Docker used to distinguish from an image built from a Dockerfile |
+|cmpl |	complete	| |	Done, completed, finished |
+|cntn |	Content(s)	| |	Contents of e.g. a file or message |
+|cntr |	Centered |	| 	As in a windowing function. |
+|comb |	combine |	|	Combine/merge  |
 |conc |	Concentration | |		
-|conf |	confidence	|	for use such as in confidence level |
+|conf |	confidence	| |	for use such as in confidence level |
 |cons |	Consistent/consistency | |		
 |conv |	Conversion	| |	
 |cor |	correction	| |	
 |corl |	Coriolis | |		
 |corr |	correlation | |		
 |cp |	Specific heat capacity at constant pressure		| |
-|crit |	criterion |		for use such as in stopping criterion for an iteration |
+|crit |	criterion |	|	for use such as in stopping criterion for an iteration |
