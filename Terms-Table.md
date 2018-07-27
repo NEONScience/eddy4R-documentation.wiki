@@ -12,7 +12,7 @@
 |air |	air	| |	For example to distinguish air temperature tempAir from sonic temperature tempSoni |
 |airc |	Aircraft | |		
 |alb |	Albedo	| |	
-|alg |	Algorithm	|	For use such as in algorithm name NameAlg |
+|alg |	Algorithm	| |	For use such as in algorithm name NameAlg |
 |all |	All		| |
 |alt |	Alternative	| |	
 |amf |	AmeriFlux	| |	
