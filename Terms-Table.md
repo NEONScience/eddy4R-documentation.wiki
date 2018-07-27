@@ -1,4 +1,4 @@
-code | description |	Units |	Comment
+| code | description |	Units |	Comment |
 
 | ------------- | ------------- | ------------- |
 
