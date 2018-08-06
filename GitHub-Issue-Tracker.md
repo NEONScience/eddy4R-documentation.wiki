@@ -1,0 +1,5 @@
+# GitHub Issue Tracker 
+
+In order to facilitate the DevOps approach, the GitHub Issue Tracker is used as an interface for eddy4R users to request additional features and functionality, as well as report bug fixes. The eddy4R development team works according to the Agile project management methodology, where discrete portions of work, or "user stories", are performed in two-week cycles called "sprints". New issues will be incorporated into the eddy4R development user story  backlog, and subsequently scheduled for work in upcoming sprints according to priority. We encourage collaboration from the broader science community, and in the event that an eddy4R user would like to collaboratively work on development, GitHub issues will be used to keep track of work allocation, schedule, and progress, while issue comments can be used for group discussion.   
+
+Issues will be closed upon completion according to the release workflow that is outlined in our configuration management process. The archive of closed issues serves as a searchable and transparent record of previous development tasks.
