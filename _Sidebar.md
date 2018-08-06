@@ -1,2 +1,6 @@
 # Table of Contents
-- What is eddy4R?
+- [DevOps Approach](#DevOps-Approach)
+- [Github Issue Tracker](#Github-Issue-Tracker)
+- [Github Forking Workflow](#Github-Forking-Workflow)
+- [eddy4R Branching Model](#eddy4R-Branching-Model)
+- [Travis-CI](#Travis-CI)
