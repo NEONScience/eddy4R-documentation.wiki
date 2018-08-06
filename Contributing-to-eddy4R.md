@@ -1,7 +1,7 @@
 Contents:
 1. [DevOps Approach](#DevOps-Approach)
 1. [Github Issue Tracker](#Github-Issue-Tracker)
-2. [Github Forking Workflow]( #Github-Forking-Workflow)
+2. [Github Forking Workflow](#Github-Forking-Workflow)
 3. [eddy4R Branching Model](#eddy4R-Branching-Model)
 3. [Travis-CI](#Travis-CI)
 
