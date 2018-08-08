@@ -1,4 +1,4 @@
-[[/img/icon/Edd4R-Icon-Master-It-blue-R.png| "eddy4R icon"]]
+[[/img/icon/Edd4R-Icon-Master-lt-blue-R.png| "eddy4R icon"]]
 
 # Table of Contents
 - [DevOps Approach](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#devops-approach)
