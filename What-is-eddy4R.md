@@ -1,5 +1,5 @@
 
-[[/img/icon/Edd4R-Icon-Master-lt-blue-R.png| "eddy4R icon"]]
+[[/img/icon/Eddy4R-Icon-Master-lt-blue-R.png| "eddy4R icon"]]
 
 
 [[/img/eddies.gif| "eddies"]]
