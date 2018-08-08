@@ -1,3 +1,5 @@
+![eddy4R icon](https://www.dropbox.com/s/r8ayijpme4coiek/Eddy4R-Icon-Master_lt-Blue-R.png?dl=0)
+
 [[/img/icon/Edd4R-Icon-Master-lt-blue-R.jpeg| "eddy4R icon"]]
 
 # Table of Contents
