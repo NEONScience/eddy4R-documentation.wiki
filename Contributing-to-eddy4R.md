@@ -1,28 +1,16 @@
 Contents:
-- [DevOps Approach](#devOps-approach)
 - [Github Issue Tracker](#github-issue-tracker)
 - [Github Forking Workflow](#github-forking-workflow)
 - [eddy4R Branching Model](#eddy4R-branching-model)
 - [Travis-CI](#travis-ci)
 
-# DevOps Approach
-
-The NEON DevOps approach was fully documented in [Metzger et al. (2017)]("https://www.geosci-model-dev.net/10/3189/2017/"), so I will quote the paper below to give a brief description:
-
-> NEON’s DevOps framework consists of a periodic sequence (Figure 2) that incorporates these workflow steps. For this purpose we define NEON Science as personnel working directly on the NEON project, and the Science Community, regardless of whether they also work on the NEON project, as anyone producing or using data, algorithms, or research products related to the NEON data themes (Atmosphere; Biogeochemistry; Ecohydrology; Land Cover and Processes; Organisms, Populations, and Communities): The science community contributes algorithms and best practices (1). Implicitly or explicitly, this embodies the DevOps: Plan stage – the algorithms most valued by the community are being incorporated. Together with NEON Science (2), these algorithms are coded in the open-source R computational environment (DevOps: Create stage). DevOps: Verify (testing) and Package (packaging) are performed as the code is compiled into eddy4R packages via the GitHub distributed version control system (3). NEON Science releases an eddy4R version from GitHub, which automatically builds an eddy4R-Docker image on DockerHub as specified in a “Dockerfile” (4; DevOps: Release stage). The eddy4R-Docker image is immediately available for deployment by NEON CI (5; DevOps: Configure & Monitor stages), the Science Community (1) and NEON Science (2) alike. Here the DevOps: Configure (computational resource allocation) & Monitor stages occur. Monitoring of end-user experience is also performed in GitHub (3) via issue-tracking.
-
-[[/img/Contributing to eddy4R/DevOps_1.png| "DevOps Cycle]]
-
-How this DevOps cycle is realized in Github is described in the figure below.
-
-[[/img/Contributing to eddy4R/DevOps_2.png| "DevOps Github Cycle"]]
-
-
 
 
 # Github Issue Tracker
 
+In order to facilitate the [DevOps approach](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#devops-approach), the GitHub Issue Tracker is used as an interface for eddy4R users to report bug fixes and request additional features and functionality, while also providing developers a way to keep track of current and future work. The eddy4R development team works according to the Agile project management methodology, where discrete portions of work, or "user stories", are performed in two-week cycles called "sprints". New issues will be incorporated into the eddy4R development user story  backlog, and subsequently scheduled for work in upcoming sprints according to priority. We encourage collaboration from the broader science community, and in the event that an eddy4R user would like to collaboratively work on development, GitHub issues will be used to keep track of work allocation, schedule, and progress, while issue comments can be used for group discussion.   
 
+Issues will be closed upon completion according to the release workflow that is outlined in our configuration management process. The archive of closed issues serves as a searchable and transparent record of previous development tasks.
 
 # Github Forking Workflow
 
