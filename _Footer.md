@@ -16,7 +16,7 @@ To inquire with repository maintainers on questions or ideas that fall outside t
 <!-- HTML tags to produce image, resize, add hyperlink. -->
 <!-- ONLY WORKS WITH HTML or GITHUB documents -->
 <a href="http://www.neonscience.org/">
-<img src="logo.png" width="300px" />
+<img src="/img/logo-neon.png" width="300px" />
 </a>
 
 <!-- Acknowledgements text -->
