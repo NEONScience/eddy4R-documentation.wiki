@@ -2,13 +2,13 @@
 
 To inquire with repository maintainers on questions or ideas that fall outside the Github Issue Tracker workflow, please contact us @ [eddy4R.info@gmail.com](mailto:eddy4R.info@gmail.com)
 
-[David Durden]("https://www.neonscience.org/observatory/staff/david-durden") 
+[David Durden](https://www.neonscience.org/observatory/staff/david-durden) 
 
-[Stefan Metzger]("https://www.neonscience.org/observatory/staff/stefan-metzger") 
+[Stefan Metzger](https://www.neonscience.org/observatory/staff/stefan-metzger) 
 
-[Cove Sturtevant]("https://www.neonscience.org/observatory/staff/cove-sturtevant") 
+[Cove Sturtevant](https://www.neonscience.org/observatory/staff/cove-sturtevant) 
 
-[Natchaya Pingintha-Durden]("https://www.neonscience.org/observatory/staff/natchaya-pingintha-durden")
+[Natchaya Pingintha-Durden](https://www.neonscience.org/observatory/staff/natchaya-pingintha-durden)
 
 ### Credits & Acknowledgements
 
