@@ -1,12 +1,14 @@
 ### Repository maintainers
 
-David Durden ddurden@battelleecology.org
+To inquire with repository maintainers on questions or ideas that fall outside the Github Issue Tracker workflow, please contact us @ [eddy4R.info@gmail.com](mailto:eddy4R.info@gmail.com)
 
-Stefan Metzger smetzger@battelleecology.org
+[David Durden]("https://www.neonscience.org/observatory/staff/david-durden") 
 
-Cove Sturtevant csturtevant@battelleecology.org
+[Stefan Metzger]("https://www.neonscience.org/observatory/staff/stefan-metzger") 
 
-Natchaya Pingintha-Durden ndurden@battelleecology.org
+[Cove Sturtevant]("https://www.neonscience.org/observatory/staff/cove-sturtevant") 
+
+[Natchaya Pingintha-Durden]("https://www.neonscience.org/observatory/staff/natchaya-pingintha-durden")
 
 ### Credits & Acknowledgements
 
