@@ -2,6 +2,11 @@
 
 
 # Table of Contents
+- [What is eddy4R](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/What-is-eddy4R)
+     - [eddy4R Background](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/What-is-eddy4R#eddy4r-background)
+     - [DevOps Approach](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/What-is-eddy4R#devops-approach)
+     - [Eddy-covariance Calculations](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/What-is-eddy4R#eddy-covariance-calculations)
+
 - [Contributing to eddy4R](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R)
     - [Github Issue Tracker](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#github-issue-tracker)
     - [Github Forking Workflow](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#github-forking-workflow)
