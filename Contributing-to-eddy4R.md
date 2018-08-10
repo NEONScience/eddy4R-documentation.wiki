@@ -2,6 +2,8 @@ Contents:
 - [Github Issue Tracker](#github-issue-tracker)
 - [Github Forking Workflow](#github-forking-workflow)
 - [eddy4R Branching Model](#eddy4R-branching-model)
+- [Coding style](#coding-style)
+- [Terms table](#terms-table)
 - [Travis-CI](#travis-ci)
 
 
