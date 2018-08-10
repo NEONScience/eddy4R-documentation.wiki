@@ -71,6 +71,86 @@ The eddy4R repo is read access only; thus, to contribute to eddy4R you must use 
 		- in `deve`, copy `dock/eddy4R-deve/Dockerfile` to root directory, commit, push
 delete branch `fixDesc`
 
+# Coding style
+
+## File header
+
+- standard header based on [eddy4R.base/R/def.env.glob.R](https://github.com/NEONScience/NEON-FIU-algorithm/blob/master/pkgs/eddy4R.base/R/def.env.glob.R)
+- include [Roxygen2 tags](https://cran.r-project.org/web/packages/roxygen2/index.html)
+
+## Naming conventions
+
+### Based on (in descending order):
+
+- [https://journal.r-project.org/archive/2012-2/RJournal_2012-2_Baaaath.pdf](https://journal.r-project.org/archive/2012-2/RJournal_2012-2_Baaaath.pdf)
+- [http://blog.lmorchard.com/2013/01/23/naming-conventions/](http://blog.lmorchard.com/2013/01/23/naming-conventions/)
+- [http://adv-r.had.co.nz/Style.html](http://adv-r.had.co.nz/Style.html)
+- [https://google.github.io/styleguide/Rguide.xml#identifiers](https://google.github.io/styleguide/Rguide.xml#identifiers)
+
+### General concept:
+
+- base-name (fundamental aspect) followed by modifier(s)
+- each base-name or modifier min 2, max 4 alphanumeric characters long (incl. numbers 00, 01…)
+- modifiers in descending hierarchical order: The majority of variations should be expected for the last modifier. Example for the variable temperature (temp) measured in a single cell (tempCell) at inlet (tempCellIn), center (tempCellMid), outlet (tempCellOut) positions.
+- {**no** CAPITALIZATION exceptions for (i) chemical formulae (e.g., co2, h2o), (ii) abbreviations not exceeding 2 characters when not at the beginning of an object (e.g. qf)}
+
+### Convention for R-objects:
+
+- variables all camelCase
+	- baseModi
+	- base-name is a noun carrying the unit of the variable
+	- example: tempPot for potential temperature [K]
+	- running indices idxModi (e.g. used in for-loops) 
+		- follows the hierarchical convention for variables
+		- base-name is always 'idx', and Modi the object followed by variables or parameters it is executed over
+		- example: idxMatVar for the index idx running through a matrix Mat by variables Var
+
+- constants, parameters all PascalCase
+	- BaseModi
+	- base-name is a noun carrying the unit of the parameter
+	- example: Temp00 for NIST standard temperature (293.5 K)
+	- parameter definition
+		- single number
+		- not changing through the course of a definition-function, wrapper-function or workflow evaluation
+	- parameter-set definition
+		- multiple parameters are being supplied
+		- parameter-set is a list with entries for individual parameters
+		- parameter-set follows parameter coding style
+
+- environmental variables all UPPERCASE
+	- BASEMODI
+	- base-name is a noun carrying the unit of the environmental variable (if applicable)
+	- example: DIRINP for the absolute path to the input data file
+	- environmental variable definition
+		- provided from the host operating system to the eddy4R R-session 
+		- user-specified environmental variables are imported to the eddy4R R-session using base::Sys.getenv()
+		- upon import these user-specified environmental variables are converted to the parameter naming convention for further use (see above)
+
+- functions and workflows
+        - all lowercase with period separator: base.modi
+	- **no** exceptions to the 2-4 character limit for each base or modifier name
+	- base-name is a verb, one of def (define function), wrap (wrap several functions together), flow (workflow), docu
+        - general structure 
+            - def.base.modi
+            - wrap.base.modi
+            - flow.base.modi
+
+| type of function  | base | modi 
+| ------------- | ------------- | ------------- |
+| general  | dominating property generated in output (e.g., def.dspk)  | methodological specifiers from least to most variation (e.g., def.dspk.filt.med) |
+| quantity-specific  | output quantity (e.g. def.dens)  | output specifiers followed by (i) input specifiers and (ii) methodological specifiers from least to most variation (e.g., def.dens.pres.pois.R) |
+
+	- example: def.env.glob() for a function defining parts of a global environment
+
+- classes, structures all uppercase with period separator
+	- BASE.MODI
+	
+## Terms
+
+- eddy4R keeps a controlled set of terms that are used in naming variables, parameters, and function following the eddy4R [Coding style](#coding-style).
+- **Current [Terms table](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Terms-Table)**
+
+
 # Travis-CI
 
 - Travis-CI documentation for building and testing an R project: https://docs.travis-ci.com/user/languages/r/
