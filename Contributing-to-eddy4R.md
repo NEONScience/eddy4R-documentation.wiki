@@ -145,7 +145,7 @@ delete branch `fixDesc`
 - classes, structures all uppercase with period separator
 	- BASE.MODI
 	
-## Terms
+## [Terms table](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Terms-Table)
 
 - eddy4R keeps a controlled set of terms that are used in naming variables, parameters, and function following the eddy4R [Coding style](#coding-style).
 - **Current [Terms table](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Terms-Table)**
