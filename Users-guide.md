@@ -1,3 +1,9 @@
+Contents:
+- [Repository structure](#repository-structure)
+    - [Repository folder structure](#Repository-folder-structure)
+- [Data formats](#data-formats)
+
+
 # Repository structure
 
 ## Repository folder structure
