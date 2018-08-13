@@ -16,6 +16,11 @@
     - [Terms table](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#terms-table)
     - [Travis-CI](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#travis-ci)
   
+- [Getting Started](https://github.com/NEONScience/eddy4R-documentation/wiki/Getting-started)
+    - [2.1 Install Docker](https://github.com/NEONScience/eddy4R-documentation/wiki/Getting-started#InstallDocker)
+    - [2.2 Access eddy4R](https://github.com/NEONScience/eddy4R-documentation/wiki/Getting-started#AccessEddy4R)
+    - [2.3 Alternative methods](https://github.com/NEONScience/eddy4R-documentation/wiki/Getting-started#AlternativeMethods)
+
 - [Users Guide](https://github.com/NEONScience/eddy4R-documentation/wiki/Users-guide)
     - [Repository structure](https://github.com/NEONScience/eddy4R-documentation/wiki/Users-guide#repository-structure)
     - [Data formats](https://github.com/NEONScience/eddy4R-documentation/wiki/Users-guide#data-formats)
