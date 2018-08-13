@@ -15,4 +15,14 @@
     - [Coding style](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#coding-style)
     - [Terms table](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#terms-table)
     - [Travis-CI](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#travis-ci)
+  
+- [Users Guide](https://github.com/NEONScience/eddy4R-documentation/wiki/Users-guide)
+    - [Repository structure](https://github.com/NEONScience/eddy4R-documentation/wiki/Users-guide#repository-structure)
+    - [Data formats](https://github.com/NEONScience/eddy4R-documentation/wiki/Users-guide#data-formats)
     
+- [Developer's Guide](https://github.com/NEONScience/eddy4R-documentation/wiki/Developers-guide)    
+    - [3.1 Use GitHub in dockerized Rstudio Server](https://github.com/NEONScience/eddy4R-documentation/wiki/Developers-guide#Rstudio)    
+    - [3.1 Use GitHub in dockerized Rstudio Server](https://github.com/NEONScience/eddy4R-documentation/wiki/Developers-guide#Rstudio)
+    - [3.2 Github developers guide](https://github.com/NEONScience/eddy4R-documentation/wiki/Developers-guide#GithubDevelopersGuide)
+    - [3.3 Adjust functions and workflow templates, and share code](https://github.com/NEONScience/eddy4R-documentation/wiki/Developers-guide#AdjustFunction)
+    - [3.4 Additional Docker resources](https://github.com/NEONScience/eddy4R-documentation/wiki/Developers-guide#DockerResources)
