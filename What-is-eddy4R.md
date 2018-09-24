@@ -38,8 +38,8 @@ How this DevOps cycle is realized in Github is described in the figure below.
 This is a short FAQ that will grow as we receive feedback from the user community.
 
 - Q: Why is NEON using eddy4R to process eddy-covariance data?
-      - A: eddy4R (Metzger et al., 2017)…
-    	      - …is an existing off-the-shelf solution like EddyPro (Fratini et al.), TK3 (Mauder et al.), EddyUH (Mammarella et al.), EdiRe (Clement et al.) and others. The main difference is that eddy4R is not a pre-compiled "black box", but consisting of open-source modules that can be modified and combined to user-defined workflows as needed. Mauder and Clement are contributing to eddy4R, among others.
+   - A: eddy4R (Metzger et al., 2017)…
+     - …is an existing off-the-shelf solution like EddyPro (Fratini et al.), TK3 (Mauder et al.), EddyUH (Mammarella et al.), EdiRe (Clement et al.) and others. The main difference is that eddy4R is not a pre-compiled "black box", but consisting of open-source modules that can be modified and combined to user-defined workflows as needed. Mauder and Clement are contributing to eddy4R, among others.
     	      - …provides the necessary flexibility to efficiently mold an eddy-covariance software into the NEON Cyberinfrastructure, Data Products and Problem Tracking and Resolution framework.
     	      - …calculates storage flux from tower profiles, which is not handled by other flux processors.
 	      - …produces fluxes that fulfil requirements ensuring critical NEON science questions can be addressed. Standard configurations of "black box" processors essentially produce engineering-grade fluxes.
