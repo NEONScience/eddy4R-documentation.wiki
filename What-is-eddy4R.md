@@ -1,5 +1,5 @@
 
-[[/img/icon/Eddy4R-Icon-Master_lt-Blue-R.png|height = 50| width = 200| "eddy4R icon"]]
+[[/img/icon/Eddy4R-Icon-Master_lt-Blue-R.png|height = 50px]]
 
 # What is eddy4R?
 
