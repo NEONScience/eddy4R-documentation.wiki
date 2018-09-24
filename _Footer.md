@@ -18,7 +18,7 @@ To inquire with repository maintainers on questions or ideas that fall outside t
 
 
 <a href="http://www.neonscience.org/">
-[[/img/logo-neon.png| "NEON"]]
+[[/img/logo-neon.png|width = 250px| "NEON"]]
 </a>
 
 <!-- Acknowledgements text -->
