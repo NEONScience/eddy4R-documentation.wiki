@@ -1,4 +1,4 @@
-<a href="#Home">[[/img/icon/Eddy4R-Icon-Master_lt-Blue-R.png| "eddy4R icon"]]</a>
+<a href="/Home">[[/img/icon/Eddy4R-Icon-Master_lt-Blue-R.png| "eddy4R icon"]]</a>
 
 
 # Table of Contents
