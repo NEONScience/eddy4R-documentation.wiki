@@ -10,7 +10,7 @@ Contents:
 
 # Github Issue Tracker
 
-In order to facilitate the [DevOps approach](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Contributing-to-eddy4R#devops-approach), the GitHub Issue Tracker is used as an interface for eddy4R users to report bug fixes and request additional features and functionality, while also providing developers a way to keep track of current and future work. The eddy4R development team works according to the Agile project management methodology, where discrete portions of work, or "user stories", are performed in two-week cycles called "sprints". New issues will be incorporated into the eddy4R development user story  backlog, and subsequently scheduled for work in upcoming sprints according to priority. We encourage collaboration from the broader science community, and in the event that an eddy4R user would like to collaboratively work on development, GitHub issues will be used to keep track of work allocation, schedule, and progress, while issue comments can be used for group discussion.   
+In order to facilitate the [[DevOps approach|Contributing-to-eddy4R#devops-approach]], the GitHub Issue Tracker is used as an interface for eddy4R users to report bug fixes and request additional features and functionality, while also providing developers a way to keep track of current and future work. The eddy4R development team works according to the Agile project management methodology, where discrete portions of work, or "user stories", are performed in two-week cycles called "sprints". New issues will be incorporated into the eddy4R development user story  backlog, and subsequently scheduled for work in upcoming sprints according to priority. We encourage collaboration from the broader science community, and in the event that an eddy4R user would like to collaboratively work on development, GitHub issues will be used to keep track of work allocation, schedule, and progress, while issue comments can be used for group discussion.   
 
 Issues will be closed upon completion according to the release workflow that is outlined in our configuration management process. The archive of closed issues serves as a searchable and transparent record of previous development tasks.
 
@@ -77,7 +77,7 @@ delete branch `fixDesc`
 
 ## File header
 
-- standard header based on [eddy4R.base/R/def.env.glob.R](https://github.com/NEONScience/NEON-FIU-algorithm/blob/master/pkgs/eddy4R.base/R/def.env.glob.R)
+- standard header based on [eddy4R.base/R/def.env.glob.R](https://github.com/NEONScience/eddy4R/blob/master/pack/eddy4R.base/R/def.env.glob.R)
 - include [Roxygen2 tags](https://cran.r-project.org/web/packages/roxygen2/index.html)
 
 ## Naming conventions
@@ -147,10 +147,10 @@ delete branch `fixDesc`
 - classes, structures all uppercase with period separator
 	- BASE.MODI
 	
-## [Terms table](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Terms-Table)
+## [[Terms table|Terms-Table]]
 
 - eddy4R keeps a controlled set of terms that are used in naming variables, parameters, and function following the eddy4R [Coding style](#coding-style).
-- **Current [Terms Table](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Terms-Table)**
+- **Current [[Terms table|Terms-Table]]**
 
 
 # Travis-CI

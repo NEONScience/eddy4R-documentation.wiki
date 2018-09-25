@@ -7,15 +7,7 @@
      - [[Eddy-covariance Calculations|What-is-eddy4R#eddy-covariance-calculations]]
      - [[DevOps Approach|What-is-eddy4R#devops-approach]]
      - [[FAQ|What-is-eddy4R#faq]]
-
-- [[Contributing to eddy4R|Contributing-to-eddy4R]]
-    - [[Github Issue Tracker|Contributing-to-eddy4R#github-issue-tracker]]
-    - [[Github Forking Workflow|Contributing-to-eddy4R#github-forking-workflow]]
-    - [[eddy4R Branching Model|Contributing-to-eddy4R#eddy4r-branching-model]]
-    - [[Coding style|Contributing-to-eddy4R#coding-style]]
-    - [[Terms table|Contributing-to-eddy4R#terms-table]]
-    - [[Travis-CI|Contributing-to-eddy4R#travis-ci]]
-  
+     
 - [[Getting Started|Getting-started]]
     - [[2.1 Install Docker|Getting-started#InstallDocker]]
     - [[2.2 Access eddy4R|Getting-started#AccessEddy4R]]
@@ -30,4 +22,13 @@
     - [[3.1 Use GitHub in dockerized Rstudio Server|Developers-guide#Rstudio]]
     - [[3.2 Github developers guide|Developers-guide#GithubDevelopersGuide]]
     - [[3.3 Adjust functions and workflow templates, and share code|Developers-guide#AdjustFunction]]
-    - [[3.4 Additional Docker resources|Developers-guide#DockerResources]]
+    - [[3.4 Additional Docker resources|Developers-guide#DockerResources]]     
+
+- [[Contributing to eddy4R|Contributing-to-eddy4R]]
+    - [[Github Issue Tracker|Contributing-to-eddy4R#github-issue-tracker]]
+    - [[Github Forking Workflow|Contributing-to-eddy4R#github-forking-workflow]]
+    - [[eddy4R Branching Model|Contributing-to-eddy4R#eddy4r-branching-model]]
+    - [[Coding style|Contributing-to-eddy4R#coding-style]]
+    - [[Terms table|Contributing-to-eddy4R#terms-table]]
+    - [[Travis-CI|Contributing-to-eddy4R#travis-ci]]
+  

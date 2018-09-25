@@ -1,6 +1,5 @@
 Contents:
 - [Repository structure](#repository-structure)
-    - [Repository folder structure](https://github.com/ddurden/NEON-FIU-algorithm-ddurden/wiki/Users-guide#repository-folder-structure)
 - [Data formats](#data-formats)
 
 
