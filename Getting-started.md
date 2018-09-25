@@ -11,14 +11,14 @@ Metzger, S., D. Durden, C. Sturtevant, H. Luo, N. Pingintha-durden, and T. Sachs
 
 Content on this page includes:
 
-- [2.1 Install Docker](#InstallDocker)
-- [2.2 Access eddy4R](#AccessEddy4R)
-- [2.3 Alternative methods](#AlternativeMethods) 
+- [Install Docker](#InstallDocker)
+- [Access eddy4R](#AccessEddy4R)
+- [Alternative methods](#AlternativeMethods) 
 
 
 <a name="InstallDocker"></a>
 
-# 2.1 Install Docker
+# Install Docker
 
 To work with the eddy4R–Docker image, you first need to sign up for an 
 account at <a href="https://hub.docker.com/" target="_blank">DockerHub</a>. 
@@ -30,7 +30,7 @@ consider reading through the content from CyVerse's Container Camp's
 This section provides information about installation of docker on different operating systems:
 
 - [RHEL / CentOS 7.1](#RHEL)
-- [Windowns](#Windowns)
+- [Windows](#Windows)
 
 
 <a name="RHEL"></a>
@@ -45,7 +45,7 @@ This section provides information about installation of docker on different oper
 	- add Docker to autostart
 
 
-<a name="Windowns"></a>
+<a name="Windows"></a>
 
 ## Windows 
 
@@ -58,7 +58,7 @@ This section provides information about installation of docker on different oper
 
 <a name="AccessEddy4R"></a>
 
-# 2.2 Access eddy4R
+# Access eddy4R
 
 There different ways that you can access eddy4R package. This section provides following info to user:
 
@@ -155,7 +155,7 @@ There different ways that you can access eddy4R package. This section provides f
 
 <a name="AlternativeMethods"></a>
 
-# 2.3 Alternative methods
+# Alternative methods
 
 Instead of using eddy4R in Dockerized Rstudio, one can also elect not to use Docker, or not to use Rstudio. This section introduce alternative methods:
 

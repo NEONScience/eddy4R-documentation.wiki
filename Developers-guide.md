@@ -4,15 +4,15 @@ This page provides guidance to use Git and Github to track your work, as well as
 
 Content in this page includes:
 
-- [3.1 Use GitHub in dockerized Rstudio Server](#Rstudio)
-- [3.2 Github developers guide](#GithubDevelopersGuide)
-- [3.3 Adjust functions and workflow templates, and share code](#AdjustFunction)
-- [3.4 Additional Docker resources](#DockerResources)
+- [Use GitHub in dockerized Rstudio Server](#Rstudio)
+- [Github developers guide](#GithubDevelopersGuide)
+- [Adjust functions and workflow templates, and share code](#AdjustFunction)
+- [Additional Docker resources](#DockerResources)
 
 
 <a name="Rstudio"></a>
 
-# 3.1 Use GitHub in dockerized Rstudio Server
+# Use GitHub in dockerized Rstudio Server
 
 - once logged into Rstudio Server with access to the host file system (see 2.2 Access eddy4R in User's guide), only a few additional steps are needed to utilize Git and GitHub assuming that you already had your github account, you are permitted to access NEON FIU algorithm repository, you have create your own copy in your fork. If not, proceed to section 3.2 Github users guide first before continue the steps below.
 - in this way, use of the most current and fully configured eddy4r Docker image can be extended from pure data processing to version controlled editing
@@ -30,7 +30,7 @@ Content in this page includes:
 
 <a name="GithubUsersGuide"></a>
 
-# 3.2 Github developers guide
+# Github developers guide
 
 This section lays out the necessary essentials to use Git and Github for:
 
@@ -316,7 +316,7 @@ See [here](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
 
 <a name="AdjustFunction"></a>
 
-# 3.3 Adjust functions and workflow templates, and share code 
+# Adjust functions and workflow templates, and share code 
 
 This section provides info for users to adjust functions (./pack/) and workflow templates (./flow/), and share code developments back to the code base.
 
@@ -482,7 +482,7 @@ However, the most robust way to use package data is the use the double-colon ope
 
 <a name="DockerResources"></a>
 
-# 3.4 Additional Docker resources 
+# Additional Docker resources 
 
 - Introductory podcast (60 min): [Software Engineering Radio Episode 217: James Turnbull on Docker](http://www.se-radio.net/2015/01/episode-217-james-turnbull-on-docker/)- 	
 - Boettiger, C.: An introduction to Docker for reproducible research, with examples from the R environment, Operating Systems Review, 49, 71-79, doi:10.1145/2723872.2723882, 2015.
