@@ -78,7 +78,7 @@ There different ways that you can access eddy4R package. This section provides f
 		docker login 
 - start an interactive [Rstudio Server](https://www.rstudio.com/products/rstudio/) session with access to eddy4R functions and workflows:
 
-		docker run -d -p 8787:8787 stefanmet/eddy4r-deve:v0.0.8
+		docker run -d -p 8787:8787 stefanmet/eddy4r-deve:1.0.0
 
 - in Linux, the IP address of the Docker host `MY-IP-ADDRESS` is simply `localhost`, and in Windows `MY-IP-ADDRESS` is determined from opening `cmd.exe`, typing `docker-machine ip default`, and hitting enter
 - open a web-browser and log into the Rstudio Server session, with `MY-IP-ADDRESS` replaced by the IP address of the Docker host:
@@ -106,7 +106,7 @@ There different ways that you can access eddy4R package. This section provides f
 - Docker runs as superuser, and in order to ensure consistent file ownership and permissions, it is important to keep track of the Linux `$USER` and `$UID`
 - start the Rstudio session with access to the host file system and user information:      
 
-		docker run -d -p 8787:8787 -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:v0.0.8
+		docker run -d -p 8787:8787 -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:1.0.0
 
 - open a web-browser and log into the Rstudio Server session, with `MY-IP-ADDRESS` replaced by the IP address of the Docker host, and `MY-USER-NAME` replaced by your user name on the host machine (e.g., smetzger):
 
@@ -124,7 +124,7 @@ There different ways that you can access eddy4R package. This section provides f
 - these folder locations can be modified by the user as needed/appropriate, but it should be noted that by default only the Windows `C:\users` folder [can be shared with Docker](https://github.com/boot2docker/boot2docker/issues/846)
 - start the Rstudio session with access to the host file system:      
 
-		docker run -d -p 8787:8787 -v /c/Users/smetzger/docker-data:/home/rstudio/smetzger/eddy stefanmet/eddy4r-deve:v0.0.8
+		docker run -d -p 8787:8787 -v /c/Users/smetzger/docker-data:/home/rstudio/smetzger/eddy stefanmet/eddy4r-deve:1.0.0
 
 - open a web-browser and log into the Rstudio Server session, with `MY-IP-ADDRESS` replaced by the IP address of the Docker host:
 
@@ -283,23 +283,23 @@ For the users who want to use Docker for batch processing, it is possible to use
 - the following examples are for Linux, but can be simplified for Windows following the preceding sections
 	- the `Rscript` command, applied to an R-instruction file `flow.turb.tow.neon.dock.r` located at `/home/$USER/eddy/flow/`, runs in the foreground and provides standard R command line output for supervision:
 
-			docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:v0.0.8 Rscript /home/$USER/eddy/flow/flow.turb.tow.neon.dock.r
+			docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:1.0.0 Rscript /home/$USER/eddy/flow/flow.turb.tow.neon.dock.r
 
 		- the `Rscript` command can also be used with the same R-instruction file `flow.turb.tow.neon.dock.r`, but located at a URL such as `https://www.dropbox.com/s/0yi4v3gvye1bnr2/flow.turb.tow.neon.dock.r?dl=1` ([additional info](https://github.com/HenrikBengtsson/Wishlist-for-R/issues/24)):
 	
-				docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:v0.0.8 Rscript -e "source('https://www.dropbox.com/s/0yi4v3gvye1bnr2/flow.turb.tow.neon.dock.r?dl=1')"
+				docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:1.0.0 Rscript -e "source('https://www.dropbox.com/s/0yi4v3gvye1bnr2/flow.turb.tow.neon.dock.r?dl=1')"
 
 		- here an additional example for a different R-instruction file:
 	
-				docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:v0.0.8 Rscript -e "source('https://www.dropbox.com/s/94mkenkb4v93mm6/flow.erf.dock.R?dl=1')"
+				docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:1.0.0 Rscript -e "source('https://www.dropbox.com/s/94mkenkb4v93mm6/flow.erf.dock.R?dl=1')"
 
 	- the `R CMD BATCH` command applied to the same R-instruction file runs in the foreground without command line output, but occupies the shell:
 
-			docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:v0.0.8 R CMD BATCH /home/$USER/eddy/flow/flow.turb.tow.neon.dock.r
+			docker run --rm -it -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:1.0.0 R CMD BATCH /home/$USER/eddy/flow/flow.turb.tow.neon.dock.r
 
 		- the `R CMD BATCH` command can also be run in the background in Dockers "detached" mode, returning the shell to the user:
 	
-				docker run -d -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:v0.0.8 R CMD BATCH /home/$USER/eddy/flow/flow.turb.tow.neon.dock.r
+				docker run -d -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:1.0.0 R CMD BATCH /home/$USER/eddy/flow/flow.turb.tow.neon.dock.r
 
 - **attention: the instruction file needs to explicitly load and attach R-package "methods" via library**(methods)
 	- the default behavior for `Rscript` (and apparently `R CMD BATCH`) [omits R-package "methods"](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/Rscript.html) 
