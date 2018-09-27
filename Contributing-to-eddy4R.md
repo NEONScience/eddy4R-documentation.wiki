@@ -2,6 +2,7 @@ Contents:
 - [Github Issue Tracker](#github-issue-tracker)
 - [Github Forking Workflow](#github-forking-workflow)
 - [eddy4R Branching Model](#eddy4R-branching-model)
+- [Contributing code via pull request checklist](#Contributing-code-via-pull-request-checklist)
 - [Coding style](#coding-style)
 - [Terms table](#terms-table)
 - [Travis-CI](#travis-ci)
@@ -10,9 +11,9 @@ Contents:
 
 # Github Issue Tracker
 
-In order to facilitate the [[DevOps approach|Contributing-to-eddy4R#devops-approach]], the GitHub Issue Tracker is used as an interface for eddy4R users to report bug fixes and request additional features and functionality, while also providing developers a way to keep track of current and future work. The eddy4R development team works according to the Agile project management methodology, where discrete portions of work, or "user stories", are performed in two-week cycles called "sprints". New issues will be incorporated into the eddy4R development user story  backlog, and subsequently scheduled for work in upcoming sprints according to priority. We encourage collaboration from the broader science community, and in the event that an eddy4R user would like to collaboratively work on development, GitHub issues will be used to keep track of work allocation, schedule, and progress, while issue comments can be used for group discussion.   
+In order to facilitate the [[DevOps approach|Contributing-to-eddy4R#devops-approach]], the GitHub Issue Tracker is used as an interface for eddy4R users to report bug fixes and request additional features and functionality, while also providing developers a way to keep track of current and future work. The eddy4R development team works according to the Agile project management methodology, where discrete portions of work, or "user stories", are performed in two-week cycles called "sprints". New issues will be incorporated into the eddy4R development user story  backlog, and subsequently scheduled for work in upcoming sprints according to priority, as determined by the eddy4R development team and the [NEON surface atmosphere exchange technical working group](https://www.neonscience.org/community/advisory-groups/surface-atmosphere-exchange-technical-working-group). We encourage collaboration from the broader science community, and in the event that an eddy4R user would like to collaboratively work on development, GitHub issues will be used to communicate ideas for code contribution, keep track of work allocation, schedule, and progress, while issue comments can be used for group discussion (see [Contributing code via pull request checklist](#Contributing-code-via-pull-request-checklist) for full contribution checklist).   
 
-Issues will be closed upon completion according to the release workflow that is outlined in our configuration management process. The archive of closed issues serves as a searchable and transparent record of previous development tasks.
+Issues will be closed upon completion (or may be resolved without incorporation if so decided by the governance body) according to the release workflow that is outlined in our configuration management process. The archive of closed issues serves as a searchable and transparent record of previous development tasks.
 
 # Github Forking Workflow
 
@@ -73,7 +74,10 @@ The eddy4R repo is read access only; thus, to contribute to eddy4R you must use 
 		- in `deve`, copy `dock/eddy4R-deve/Dockerfile` to root directory, commit, push
 delete branch `fixDesc`
 
-# Pull request checklist
+# Contributing code via pull request checklist
+
+- Have you entered a Github issue proposing the developments that you would like to have implemented in eddy4R?
+- Have the proposed code contributions been accepted for absorption into the eddy4R repository maintainers?
 
 ## Information to be added in pull request description
 
@@ -82,7 +86,7 @@ delete branch `fixDesc`
 - Added functionality
 - Dependencies (R, OS)
 - Initial profiling for compute resources (execution time, CPU, max RAM, max disk space)
-- Rstudio built in profiling saved and exported
+  - Rstudio built in profiling saved and exported
 			
 ## Preliminary checklist for pull request submission
 
