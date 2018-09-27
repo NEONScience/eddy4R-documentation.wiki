@@ -76,25 +76,28 @@ delete branch `fixDesc`
 # Pull request checklist
 
 ## Information to be added in pull request description
-		- What type of maintenance that needed?
-		- Who will responsible for the maintenance?
-		- Added functionality
-		- Dependencies (R, OS)
-		- Initial profiling for compute resources (execution time, CPU, max RAM, max disk space)
-		  - Rstudio built in profiling saved and exported
+
+- What type of maintenance that needed?
+- Who will responsible for the maintenance?
+- Added functionality
+- Dependencies (R, OS)
+- Initial profiling for compute resources (execution time, CPU, max RAM, max disk space)
+- Rstudio built in profiling saved and exported
 			
 ## Preliminary checklist for pull request submission
-		- Do you agree to the eddy4R license conditions? Do they meet your requirements for intellectual property, disclosure, and license compatibility?
-		- Have all the eddy4R terms been adhered to?
-		- Do you know where the code would fit inside the eddy4R family of R-packages?
-		- Has proper Roxygen documentation been added to the header of any functions? 
-		- Has additional "#comment" documentation to help understand the flow of the function been added?
-		- If pull requests contains functions inside a eddy4R package, has the package successful been built in the eddy4R docker? Has the gold test cases ran successfully, either locally or on Travis-CI (Note: Travis-CI runs automatically when a pull request is made)?
+
+- Do you agree to the eddy4R license conditions? Do they meet your requirements for intellectual property, disclosure, and license compatibility?
+- Have all the eddy4R terms been adhered to?
+- Do you know where the code would fit inside the eddy4R family of R-packages?
+- Has proper Roxygen documentation been added to the header of any functions? 
+- Has additional "#comment" documentation to help understand the flow of the function been added?
+- If pull requests contains functions inside a eddy4R package, has the package successful been built in the eddy4R docker? Has the gold test cases ran successfully, either locally or on Travis-CI (Note: Travis-CI runs automatically when a pull request is made)?
 		
 ## NEON Internal considerations
-		- Who will be responsible for the maintenance? (and what charge code?) 
-		- Is this code redundant to current eddy4R code?
-    - Should this be added as a method to an existing function instead?
+
+- Who will be responsible for the maintenance? (and what charge code?) 
+- Is this code redundant to current eddy4R code?
+- Should this be added as a method to an existing function instead?
 
 # Coding style
 
