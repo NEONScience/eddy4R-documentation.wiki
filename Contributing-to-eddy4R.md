@@ -231,10 +231,11 @@ delete branch `fixDesc`
   [[/img/Contributing to eddy4R/Travis-CI_8.png| "Travis-CI tests implemented in Github"]]
   
 ## Future improvements:
-	- Travis-CI is integrated with testthat package 
-			- True unit testing functionality. Relatively simple to automate for packages, but would require some work up front. 
-				- Can be automated for directories or packages
-					- R CMD 'check' will perform the package test
+	
+- Travis-CI is integrated with testthat package 
+		- True unit testing functionality. Relatively simple to automate for packages, but would require some work up front. 
+			- Can be automated for directories or packages
+				- R CMD 'check' will perform the package test
 					
 ## Travis-CI Resources: 
   - Hadley Wickham’s R Packages book has a section on Travis that is short but helpful; it is within the section on automated checking that also has relevant helpful information. The R docs at Travis itself are also quite helpful, although when I am having a real headscratcher of a problem I always wish there was more detail.
