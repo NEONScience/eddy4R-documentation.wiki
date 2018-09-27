@@ -91,11 +91,12 @@ delete branch `fixDesc`
 ## Preliminary checklist for pull request submission
 
 - Do you agree to the eddy4R license conditions? Do they meet your requirements for intellectual property, disclosure, and license compatibility?
-- Have all the eddy4R terms been adhered to?
-- Do you know where the code would fit inside the eddy4R family of R-packages?
+- Have all the [eddy4R terms](#terms-table) been adhered to?
+- Does the code adhere to the eddy4R [Coding style](#coding-style)?
+- Do you know where the code would fit inside the [[eddy4R family of R-packages|Users-guide#repository-structure]]?
 - Has proper Roxygen documentation been added to the header of any functions? 
 - Has additional "#comment" documentation to help understand the flow of the function been added?
-- If pull requests contains functions inside a eddy4R package, has the package successful been built in the eddy4R docker? Has the gold test cases ran successfully, either locally or on Travis-CI (Note: Travis-CI runs automatically when a pull request is made)?
+- If pull requests contains functions inside a eddy4R package, has the package successful been built in the eddy4R docker? Has the gold test cases ran successfully, either locally or on [Travis-CI](#travis-ci) (Note: Travis-CI runs automatically when a pull request is made)?
 		
 ## NEON Internal considerations
 
