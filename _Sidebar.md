@@ -2,7 +2,7 @@
 
 
 # Table of Contents
-- [[What is eddy4R|What-is-eddy4R]]
+- [[What is eddy4R?|What-is-eddy4R]]
      - [[eddy4R Background|What-is-eddy4R#eddy4r-background]]
      - [[Eddy-covariance Calculations|What-is-eddy4R#eddy-covariance-calculations]]
      - [[DevOps Approach|What-is-eddy4R#devops-approach]]
