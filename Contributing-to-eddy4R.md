@@ -156,7 +156,8 @@ delete branch `fixDesc`
 # Travis-CI
 
 - Travis-CI documentation for building and testing an R project: https://docs.travis-ci.com/user/languages/r/
-- eddy4R implementation:
+
+## eddy4R implementation:
 	- Travis-CI tests the eddy4R docker build process, including installation of dependencies and R-package builds, and runs the gold file regression test (flow.test.gold.eddy.R) to ensure changes to the code base do not impact the resulting output (unless expected and verified, which would include an update to the reference gold file).
 	- The NEON-FIU-algorithm master repo is currently set to perform testing on all pull requests made to the repo, and the results of the test will be displayed on the pull request github page (see image below). Green checks indicate the pull request passed testing, and red x's indicate a failed test.
 		
@@ -166,7 +167,8 @@ delete branch `fixDesc`
 	
 	[[/img/Contributing to eddy4R/Travis-CI_2.png| "Travis-CI tests implemented in Github"]]
 	
-- Travis-CI users guide:
+## Travis-CI users guide:
+
 		- First, signup for Travis-CI (https://travis-ci.org/) using your github ID.
     - Next, you can activate repositories that you would like to perform builds and test on. However, not that the repositories available to you are only public repositories. Travis-CI has a separate webpage (https://travis-ci.com/) for private projects. So, you will need to sign up for a Travis Pro account, which comes with 100 free builds. Once you are signed up, you should be able to sync National Ecological Observatory Network private repos and activate them for building and testing.
 
@@ -196,11 +198,12 @@ delete branch `fixDesc`
   
   [[/img/Contributing to eddy4R/Travis-CI_8.png| "Travis-CI tests implemented in Github"]]
   
-- Future improvements:
+## Future improvements:
 	- Travis-CI is integrated with testthat package 
 			- True unit testing functionality. Relatively simple to automate for packages, but would require some work up front. 
 				- Can be automated for directories or packages
 					- R CMD 'check' will perform the package test
-- Resources: 
+					
+## Travis-CI Resources: 
   - Hadley Wickham’s R Packages book has a section on Travis that is short but helpful; it is within the section on automated checking that also has relevant helpful information. The R docs at Travis itself are also quite helpful, although when I am having a real headscratcher of a problem I always wish there was more detail.
     
