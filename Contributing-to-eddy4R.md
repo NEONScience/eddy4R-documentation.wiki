@@ -36,7 +36,7 @@ The eddy4R repo is read access only; thus, to contribute to eddy4R you must use 
 	- resolve bug and test in branch "/fixDesc"
 	- pull request from branch "/fixDesc" into the release branch (e.g. `0.3.0`)
 		- resolve conflicts (there shouldn't be any, unless another bug-fix was pulled in first)
-		- perform Travis-CI test; further corrections if test fails
+		- perform Travis-CI (see [Travis-CI](#travis-ci) section for details) test; further corrections if test fails
 		- once Travis-CI successful, merge
 		- make new release candidate (e.g., `0.3.0-rc2`)
 	- subsequent pull request from release branch `0.3.0` into branch `deve`
