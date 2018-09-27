@@ -28,6 +28,7 @@
     - [[Github Issue Tracker|Contributing-to-eddy4R#github-issue-tracker]]
     - [[Github Forking Workflow|Contributing-to-eddy4R#github-forking-workflow]]
     - [[eddy4R Branching Model|Contributing-to-eddy4R#eddy4r-branching-model]]
+    - [[Contributing code via pull request checklist|Contributing-to-eddy4R#Contributing-code-via-pull-request-checklist]]
     - [[Coding style|Contributing-to-eddy4R#coding-style]]
     - [[Terms table|Contributing-to-eddy4R#terms-table]]
     - [[Travis-CI|Contributing-to-eddy4R#travis-ci]]
