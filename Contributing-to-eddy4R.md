@@ -76,7 +76,7 @@ delete branch `fixDesc`
 
 # Contributing code via pull request checklist
 
-- Have you entered a Github issue proposing the developments that you would like to have implemented in eddy4R?
+- Have you entered a [Github issue](#github-issue-tracker) proposing the developments that you would like to have implemented in eddy4R?
 - Have the proposed code contributions been accepted for absorption into the eddy4R repository maintainers?
 
 ## Information to be added in pull request description
