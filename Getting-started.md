@@ -71,7 +71,7 @@ There different ways that you can access eddy4R package. This section provides f
 ## Run Rstudio in a Docker container
 
 - sign-up at [DockerHub](https://hub.docker.com/)
-- send an Email with your DockerHub username to eddy4R team [eddy4R.info@gmail.com](mailto:eddy4R.info@gmail.com) and request to be added to the DockerHub repository "eddy4r"  
+- Navigate to the "eddy4r" DockerHub repository   
 - open a Shell (in Linux) or the Docker Quickstart Terminal (in Windows)
 - log into your DockerHub account with your DockerHub username (all lowercase, not Email!) and password:
 
