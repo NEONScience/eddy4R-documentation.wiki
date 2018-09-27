@@ -9,20 +9,20 @@
      - [[FAQ|What-is-eddy4R#faq]]
      
 - [[Getting Started|Getting-started]]
-    - [[2.1 Install Docker|Getting-started#InstallDocker]]
-    - [[2.2 Access eddy4R|Getting-started#AccessEddy4R]]
-    - [[2.3 Alternative methods|Getting-started#AlternativeMethods]]
+    - [[Install Docker|Getting-started#InstallDocker]]
+    - [[Access eddy4R|Getting-started#AccessEddy4R]]
+    - [[Alternative methods|Getting-started#AlternativeMethods]]
 
 - [[Users Guide|Users-guide]]
     - [[Repository structure|Users-guide#repository-structure]]
     - [[Data formats|Users-guide#data-formats]]
     
 - [[Developer's Guide|Developers-guide]]    
-    - [[3.1 Use GitHub in dockerized Rstudio Server|Developers-guide#Rstudio]]    
-    - [[3.1 Use GitHub in dockerized Rstudio Server|Developers-guide#Rstudio]]
-    - [[3.2 Github developers guide|Developers-guide#GithubDevelopersGuide]]
-    - [[3.3 Adjust functions and workflow templates, and share code|Developers-guide#AdjustFunction]]
-    - [[3.4 Additional Docker resources|Developers-guide#DockerResources]]     
+    - [[Use GitHub in dockerized Rstudio Server|Developers-guide#Rstudio]]    
+    - [[Use GitHub in dockerized Rstudio Server|Developers-guide#Rstudio]]
+    - [[Github developers guide|Developers-guide#GithubDevelopersGuide]]
+    - [[Adjust functions and workflow templates, and share code|Developers-guide#AdjustFunction]]
+    - [[Additional Docker resources|Developers-guide#DockerResources]]     
 
 - [[Contributing to eddy4R|Contributing-to-eddy4R]]
     - [[Github Issue Tracker|Contributing-to-eddy4R#github-issue-tracker]]
