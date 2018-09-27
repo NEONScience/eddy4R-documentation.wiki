@@ -47,7 +47,7 @@ The content in this section includes:
 - [Resolving merge conflicts](#ResolvingMergeConflicts)
 - [Github issue tracking](#GitTrack)
 - [Viewing Git commit history](#ViewHistory)
-- [Using git tags](GitTags)
+- [Using git tags](#GitTags)
 
 
 [[Go back to the top of the page]](#PageTop)
