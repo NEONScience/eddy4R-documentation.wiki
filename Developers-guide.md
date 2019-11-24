@@ -480,6 +480,31 @@ However, the most robust way to use package data is the use the double-colon ope
 
 [[Go back to the top of the page]](#PageTop)
 
+<a name="IntegrativeCollaboration"></a>
+
+# Integrative Collaboration 
+
+- When collaborating on code development, it is essential to ensure all developers are working with the same version of the Docker image, as different versions can lead to different behavior. We suggest that when a group merges a collaborative pull request, everyone jointly moves to the next image version, specifying a version tag. If a group encounters reproducibility issues, the first step in troubleshooting should be to verify that the image used by all members has the same SHA-256 digest value, which is a unique identifier for each image that is built.
+- When submitting a GitHub issue to the eddy4R repository, please include the SHA-256 digest value for the image used.
+- To determine the current image SHA-256 digest value use the following commands 
+  - pull latest Docker image from Dockerhub, also displays image digest sha256:
+    
+    docker pull REPO/IMAGE:TAG
+    docker pull REPO/IMAGE@sha256:
+
+  - run docker container; for reproducible results the digest of a specific image can be specified
+
+    docker run REPO/IMAGE:TAG
+    docker run REPO/IMAGE@sha256
+
+  - to display image digest sha256: after download
+
+    docker images --digests
+
+[[Go back to the top of this section]](#AdjustFunction)
+
+[[Go back to the top of the page]](#PageTop)
+
 <a name="DockerResources"></a>
 
 # Additional Docker resources 
