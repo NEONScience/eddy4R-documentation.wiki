@@ -493,15 +493,17 @@ However, the most robust way to use package data is the use the double-colon ope
     docker pull REPO/IMAGE:TAG
     docker pull REPO/IMAGE@sha256:
     ```
-  - run docker container; for reproducible results the digest of a specific image can be specified
+  - for reproducible results the digest of a specific image can be specified when running a container 
 
+    ```
     docker run REPO/IMAGE:TAG
     docker run REPO/IMAGE@sha256
-
+    ```
   - to display image digest sha256: after download
 
+    ```
     docker images --digests
-
+    ```
 [[Go back to the top of this section]](#AdjustFunction)
 
 [[Go back to the top of the page]](#PageTop)
