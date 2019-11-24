@@ -489,9 +489,10 @@ However, the most robust way to use package data is the use the double-colon ope
 - To determine the current image SHA-256 digest value use the following commands 
   - pull latest Docker image from Dockerhub, also displays image digest sha256:
     
+    ```
     docker pull REPO/IMAGE:TAG
     docker pull REPO/IMAGE@sha256:
-
+    ```
   - run docker container; for reproducible results the digest of a specific image can be specified
 
     docker run REPO/IMAGE:TAG
