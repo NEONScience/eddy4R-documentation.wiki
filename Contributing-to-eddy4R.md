@@ -41,12 +41,12 @@ The eddy4R repo is read access only; thus, to contribute to eddy4R you must use 
 
 - The eddy4R branching model follows the principles outlined in ["A successful Git branching model"] (https://nvie.com/posts/a-successful-git-branching-model/) described by Vincent Driessen
 - New feature release process
-	- Open the NEONScience/NEON-FIU-algorithm git project
+	- Open the NEONScience/eddy4R git project
 	- Create new release branch from /deve (e.g. `git checkout -b 0.3.0`) then push to NEONScience/eddy4r-deve repo (e.g. `git push -u origin 0.3.0`) 
 	- copy dock/eddy4R-base/Dockerfile to root directory, commit, push
 	- release from release branch (e.g., `0.3.0`) with release tag (e.g., `0.3.0-rc1`)
 - bug fixes from release branch (e.g., `0.3.0`)
-	- check out branch "/fixDesc" (e.g., fixEcseNa) in personal fork (e.g. ddurden/NEON-FIU-algorithm-ddurden) from target release branch (e.g., `git checkout -b upstream/0.3.0 fixDesc`)
+	- check out branch "/fixDesc" (e.g., fixEcseNa) in personal fork (e.g. ddurden/eddy4R-ddurden) from target release branch (e.g., `git checkout -b upstream/0.3.0 fixDesc`)
 	- Push bug fix branch "/fixDesc" to github fork (`git push -u origin fixDesc`)
 	- resolve bug and test in branch "/fixDesc"
 	- pull request from branch "/fixDesc" into the release branch (e.g. `0.3.0`)
@@ -66,7 +66,7 @@ The eddy4R repo is read access only; thus, to contribute to eddy4R you must use 
 	- once Travis-CI successful, merge
 	- make official release (e.g., `0.3.0`)
 - bug fixes from tagged/final release (e.g., `0.3.0`) 
-	- In personal fork (e.g. `ddurden/NEON-FIU-algorithm-ddurden`)
+	- In personal fork (e.g. `ddurden/eddy4R-ddurden`)
 	- check out branch `fixDesc` from target release (e.g., `0.3.0`)
 		 ```
 		 git fetch --all --tags --prune
@@ -75,7 +75,7 @@ The eddy4R repo is read access only; thus, to contribute to eddy4R you must use 
 		 git push -u origin fixDesc
 		 ```
 	- resolve bug and test in branch `fixDesc`
-	- pull request from branch `fixDesc` into the NEONScience/NEON-FIU-algorithm/master 
+	- pull request from branch `fixDesc` into the NEONScience/eddy4R/master 
 		- resolve conflicts (there shouldn't be any, unless another bug-fix was pulled in first)
 		- perform Travis-CI test; further corrections if test fails
 		- once Travis-CI successful, merge
@@ -205,7 +205,7 @@ delete branch `fixDesc`
 ## eddy4R implementation:
 	
 - Travis-CI tests the eddy4R docker build process, including installation of dependencies and R-package builds, and runs the gold file regression test (flow.test.gold.eddy.R) to ensure changes to the code base do not impact the resulting output (unless expected and verified, which would include an update to the reference gold file).
-	- The NEON-FIU-algorithm master repo is currently set to perform testing on all pull requests made to the repo, and the results of the test will be displayed on the pull request github page (see image below). Green checks indicate the pull request passed testing, and red x's indicate a failed test.
+	- The eddy4R master repo is currently set to perform testing on all pull requests made to the repo, and the results of the test will be displayed on the pull request github page (see image below). Green checks indicate the pull request passed testing, and red x's indicate a failed test.
 		
 		[[/img/Contributing to eddy4R/Travis-CI_1.png| "Travis-CI tests implemented in Github"]]
 
@@ -220,7 +220,7 @@ delete branch `fixDesc`
 
 [[/img/Contributing to eddy4R/Travis-CI_3.png| "Travis-CI tests implemented in Github"]]
 
-  - Once, accounts are activated you should see them in My Repositories tab. The NEONScience/NEON-FIU-algorithm master repo should already be activated. If you want to test your updates prior to sending a pull request, you should activate your fork (e.g. ddurden/NEON-FIU-algorithm-ddurden).
+  - Once, accounts are activated you should see them in My Repositories tab. The NEONScience/eddy4R master repo should already be activated. If you want to test your updates prior to sending a pull request, you should activate your fork (e.g. ddurden/eddy4R-ddurden).
     
     [[/img/Contributing to eddy4R/Travis-CI_4.png| "Travis-CI tests implemented in Github"]]
   
