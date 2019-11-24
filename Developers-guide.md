@@ -14,12 +14,12 @@ Content in this page includes:
 
 # Use GitHub in dockerized Rstudio Server
 
-- once logged into Rstudio Server with access to the host file system (see 2.2 Access eddy4R in User's guide), only a few additional steps are needed to utilize Git and GitHub assuming that you already had your github account, you are permitted to access NEON FIU algorithm repository, you have create your own copy in your fork. If not, proceed to section 3.2 Github users guide first before continue the steps below.
+- once logged into Rstudio Server with access to the host file system (see 2.2 Access eddy4R in User's guide), only a few additional steps are needed to utilize Git and GitHub assuming that you already had your github account, you are permitted to access the eddy4R repository, you have create your own copy in your fork. If not, proceed to section 3.2 Github users guide first before continue the steps below.
 - in this way, use of the most current and fully configured eddy4r Docker image can be extended from pure data processing to version controlled editing
 - step 4 below needs to be executed only during the first time is used (an existing Git project can later be re-opened), and the remaining steps need to be executed only during the **first time** that a **new** Docker container is run
 	1. in Rstudio -> Tools -> Global Options -> Git/SVN -> click "create RSA key" -> close the dialogue window -> click "View public key" -> copy the key to the clipboard
 	2. go to GitHub [SSH and GPG keys](https://github.com/settings/keys) and add the new SSH key
-	3. go to the landing page of the desired GitHub repository, select "SSH", and copy the SSH handle to the clipboard (example: "git@github.com:stefanmet/NEON-FIU-algorithm-stefanmet.git")
+	3. go to the landing page of the desired GitHub repository, select "SSH", and copy the SSH handle to the clipboard (example: "git@github.com:stefanmet/eddy4R-stefanmet.git")
 	4. go to Rstudio -> File -> New Project -> Version Control -> Git -> paste the SSH handle in the field for "Repository URL" -> browse to the folder location in the Docker container that corresponds the host file system -> click "Create Project"
 	5. go to Rstudio -> Tools -> Shell -> execute the following commands while replacing `GITHUB-EMAIL` and `GITHUB-USER` with the email address and user name used when registering on GitHub:
 
@@ -56,8 +56,8 @@ The content in this section includes:
 
 ## Creating your very own copy
 - Create a Github account and log in
-- Send an email to eddy4R team [eddy4R.info@gmail.com](eddy4R.info@gmail.com) and request to be added to NEON FIU algorithm repository 
-- Accept the invitation to the NEON FIU algorithm repository and open its Github page
+- Send an email to eddy4R team [eddy4R.info@gmail.com](eddy4R.info@gmail.com) and request to be added to the eddy4R repository 
+- Accept the invitation to the eddy4R repository and open its Github page
 - For most users, this repository is read-only. Here the necessary steps to be able to modify the code to your own data/workflows:
 - Fork the repository to your own Github account: [http://r-pkgs.had.co.nz/git.html#pr-make](http://r-pkgs.had.co.nz/git.html#pr-make)
 - Rename your fork by adding your Github username to it. This is done in your fork on github.com by clicking "settings" (in the menu on the right side of the screen), changing the repository name from originalname to originalname-username, and confirming by clicking "rename".
@@ -82,7 +82,7 @@ The content in this section includes:
    - .RData
    - .Rhistory
    - .Rproj.user
-   - NEON-FIU-algorithm-YOURPROJECTEXTENSION.Rproj
+   - eddy4R-YOURPROJECTEXTENSION.Rproj
 - Repeat the last two steps if you want to create more than a single local clone. E.g., one for data processing, and a second one for development, which can then be used simultaneously on the same computer (http://stackoverflow.com/questions/10665752/how-to-work-simultaneously-on-several-different-versions-of-files-with-git)
 
 [[Go back to the top of this section]](#GithubUsersGuide)
@@ -131,14 +131,14 @@ The content in this section includes:
 ### Adjusting to your needs
 - Make sure you always work on/modify your my-workflows branch, never your master branch 
 - Open the workflow file you want to use as template for your work and save your own copy with an informative addition to the file name. In that way your own workflow file will never be "overwritten" when later synchronizing with the work of others.
-- Adjust only the workflow in your own workflows file, never modify the original workflow templates or the underlying functions in the [**/routines**](https://github.com/NEONScience/NEON-FIU-algorithm/tree/master/routines) folder (that's possible, but requires additional tasks, see section 3.3 Adjust functions and workflow templates, and share code )
+- Adjust only the workflow in your own workflows file, never modify the original workflow templates or the underlying functions in the [**/routines**](https://github.com/NEONScience/eddy4R/tree/master/routines) folder (that's possible, but requires additional tasks, see section 3.3 Adjust functions and workflow templates, and share code )
 - Commit your changes frequently, accompanied by a concise but expressive commit message. Make sure to always commit before changing (checkout other) branches, as un-commited changes will be lost
 - append to previous commit
 	- in commit dialogue: don’t touch mandatory square checkmark
 - Organize your data
 	- Github limits: 1GB per repository, 100MB per file!
 	- Hence, it is necessary to keep data (large file size) separately from the algorithms (small file size, in the project directory)
-	- The project directory only contains R definition and wrapper functions in the [**/routines**](https://github.com/NEONScience/NEON-FIU-algorithm/tree/master/routines) folder, and R workflow files in the /workflows folder
+	- The project directory only contains R definition and wrapper functions in the [**/routines**](https://github.com/NEONScience/eddy4R/tree/master/routines) folder, and R workflow files in the /workflows folder
 	- Create new folders (not under the project directory!) for /in, /out... to hold your own data
 	- Modify the respective paths in your own workflow file
 - Start plugging away with your own data!
@@ -229,7 +229,7 @@ The content in this section includes:
 - open Git Shell, change folder to local project
 - only when used the first time
 
-		git remote add upstream git@github.com:NEONScience/NEON-FIU-algorithm.git
+		git remote add upstream git@github.com:NEONScience/eddy4R.git
 
 - always
 
@@ -281,7 +281,7 @@ The content in this section includes:
 ## Resolving merge conflicts
 - Merge conflicts only occur when (i) you have uncommitted changes in my-dataflows-merge01, or (ii) someone else has been editing the same portion of code as yourself (3-way merge).
 - In case (i) you simply need to commit and push any pending changes in my-dataflows-merge01 and retry the merge.
-- Case (ii) should not occur as long as you restrict your work to your own workflow file and don't touch any of the underlying functions in [**/routines**](https://github.com/NEONScience/NEON-FIU-algorithm/tree/master/routines). If however you get such a merge conflict, you have likely changed something either in a workflow template, and/or in the underlying functions in [**/routines**](https://github.com/NEONScience/NEON-FIU-algorithm/tree/master/routines). Great! As that means you are now a developer, and should continue with the "Resolve merge conflicts" section in the 3.3 Adjust functions and workflow templates, and share code).
+- Case (ii) should not occur as long as you restrict your work to your own workflow file and don't touch any of the underlying functions in [**/routines**](https://github.com/NEONScience/eddy4R/tree/master/routines). If however you get such a merge conflict, you have likely changed something either in a workflow template, and/or in the underlying functions in [**/routines**](https://github.com/NEONScience/eddy4R/tree/master/routines). Great! As that means you are now a developer, and should continue with the "Resolve merge conflicts" section in the 3.3 Adjust functions and workflow templates, and share code).
 
 <a name="GitTrack"></a>
 
@@ -354,7 +354,7 @@ Content in this section includes:
 	- pull request from my-dataflows-pull to the source repo: Issue a pull request on github.com, to ask the maintainers of the master repo to incorporate the changes in your fork
 
 - packaging
-	- [flow.pack.R function](https://github.com/NEONScience/NEON-FIU-algorithm/blob/master/flow/flow.pack/flow.pack.R)
+	- [flow.pack.R function](https://github.com/NEONScience/eddy4R/blob/master/flow/flow.pack/flow.pack.R)
 	- basic Roxygen tags need to be present, otherwise functions not included during package generation!
 
 - [enable issues tab in fork](http://stackoverflow.com/questions/16406180/is-there-a-way-to-add-issues-to-a-github-forked-repo-without-modifying-the-orig)
@@ -376,15 +376,15 @@ Content in this section includes:
 
 ## Pulling from someone else's remote into a local branch
 
-Prerequisite: ensure your master branch is up-to-date from upstream ([NEONScience/NEON-FIU-algorithm](https://github.com/NEONScience/NEON-FIU-algorithm))
+Prerequisite: ensure your master branch is up-to-date from upstream ([NEONScience/eddy4R](https://github.com/NEONScience/eddy4R))
 
 		git checkout master
 		git fetch upstream
 		git merge upstream/master
 
-If you haven't done already, add someone else's remote to your local list of remotes. Here an example for a new entry "ddurden" in the list of local remotes, with the URL "git@github.com:ddurden/NEON-FIU-algorithm-ddurden.git". Then fetch the remote:
+If you haven't done already, add someone else's remote to your local list of remotes. Here an example for a new entry "ddurden" in the list of local remotes, with the URL "git@github.com:ddurden/eddy4R-ddurden.git". Then fetch the remote:
 
-		git remote add ddurden git@github.com:ddurden/NEON-FIU-algorithm-ddurden.git
+		git remote add ddurden git@github.com:ddurden/eddy4R-ddurden.git
 		git fetch ddurden
 
 Now create a new local branch (here: "wavelet"), from your up-to-date "master" branch, pull the commits from the remote branch (here: "ddurden wavelet"), and push to your own orign:
