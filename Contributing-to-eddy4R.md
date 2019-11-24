@@ -15,6 +15,20 @@ In order to facilitate the [[DevOps approach|Contributing-to-eddy4R#devops-appro
 
 Issues will be closed upon completion (or may be resolved without incorporation if so decided by the governance body) according to the release workflow that is outlined in our configuration management process. The archive of closed issues serves as a searchable and transparent record of previous development tasks.
 
+- When submitting a GitHub issue to the eddy4R repository, please include the SHA-256 digest value for the image used.
+- To determine the current image SHA-256 digest value use the following commands 
+  - pull latest Docker image from Dockerhub, also displays image digest sha256:
+    
+    ```
+    docker pull REPO/IMAGE:TAG
+    docker pull REPO/IMAGE@sha256:
+    ```
+  - to display image digest sha256: after download
+
+    ```
+    docker images --digests
+    ```
+
 # Github Forking Workflow
 
 The eddy4R repo is read access only; thus, to contribute to eddy4R you must use a "Forking Workflow" as described in the figure below.
