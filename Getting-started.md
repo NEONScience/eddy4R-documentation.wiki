@@ -266,7 +266,7 @@ Please ensure to have super user rights in Linux or Administrator rights in Wind
 
 - in addition, eddy4R workflow templates such as a standard eddy-covariance flux processing or environmental response function processing are available
 
-- please see our [**section 3.x Developers guide**](https://github.com/NEONScience/NEON-FIU-algorithm/wiki/3.x-Developers-guide) for accessing these workflow templates and modifying them for your purposes   
+- please see our [[Developer's Guide|Developers-guide]] for accessing these workflow templates and modifying them for your purposes   
 
 [[Go back to the top of this section]](#AlternativeMethods)
 
