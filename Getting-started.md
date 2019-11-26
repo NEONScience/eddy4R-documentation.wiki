@@ -78,14 +78,14 @@ There different ways that you can access eddy4R package. This section provides f
 		docker login 
 - start an interactive [Rstudio Server](https://www.rstudio.com/products/rstudio/) session with access to eddy4R functions and workflows:
 
-		docker run -d -p 8787:8787 stefanmet/eddy4r-deve:1.0.0
+		docker run -d -p 8787:8787 -e PASSWORD=YOURPASSWORD stefanmet/eddy4r-deve:1.0.0
 
 - in Linux, the IP address of the Docker host `MY-IP-ADDRESS` is simply `localhost`, and in Windows `MY-IP-ADDRESS` is determined from opening `cmd.exe`, typing `docker-machine ip default`, and hitting enter
 - open a web-browser and log into the Rstudio Server session, with `MY-IP-ADDRESS` replaced by the IP address of the Docker host:
 
 		address: http://MY-IP-ADDRESS:8787
 		username: rstudio
-		password: rstudio
+		password: YOURPASSWORD
 
 - [rocker-org/rocker](https://github.com/rocker-org/rocker/wiki/Using-the-RStudio-image) provides additional information on the use of Rstudio in Docker
 
@@ -106,13 +106,13 @@ There different ways that you can access eddy4R package. This section provides f
 - Docker runs as superuser, and in order to ensure consistent file ownership and permissions, it is important to keep track of the Linux `$USER` and `$UID`
 - start the Rstudio session with access to the host file system and user information:      
 
-		docker run -d -p 8787:8787 -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID stefanmet/eddy4r-deve:1.0.0
+		docker run -d -p 8787:8787 -v /FIUdata/IPT_data/dynamic/WG_SCI/docker/deve/v0.0.8_SERC_20170305-1:/home/$USER/eddy -e USER=$USER -e USERID=$UID -e PASSWORD=YOURPASSWORD stefanmet/eddy4r-deve:1.0.0
 
 - open a web-browser and log into the Rstudio Server session, with `MY-IP-ADDRESS` replaced by the IP address of the Docker host, and `MY-USER-NAME` replaced by your user name on the host machine (e.g., smetzger):
 
 		address: http://MY-IP-ADDRESS:8787
 		username: MY-USER-NAME
-		password: rstudio
+		password: YOURPASSWORD
 
 - workflows located on the host file system such as examples `flow.turb.tow.neon.dock.r` and `flow.erf.dock.r` can now be executed, where the home directory in the Docker container `~` refers to `/home/$USER`:
 
@@ -124,13 +124,13 @@ There different ways that you can access eddy4R package. This section provides f
 - these folder locations can be modified by the user as needed/appropriate, but it should be noted that by default only the Windows `C:\users` folder [can be shared with Docker](https://github.com/boot2docker/boot2docker/issues/846)
 - start the Rstudio session with access to the host file system:      
 
-		docker run -d -p 8787:8787 -v /c/Users/smetzger/docker-data:/home/rstudio/smetzger/eddy stefanmet/eddy4r-deve:1.0.0
+		docker run -d -p 8787:8787 -v /c/Users/smetzger/docker-data:/home/rstudio/smetzger/eddy -e PASSWORD=YOURPASSWORD stefanmet/eddy4r-deve:1.0.0
 
 - open a web-browser and log into the Rstudio Server session, with `MY-IP-ADDRESS` replaced by the IP address of the Docker host:
 
 		address: http://MY-IP-ADDRESS:8787
 		username: rstudio
-		password: rstudio
+		password: YOURPASSWORD
 
 [[Go back to the top of this section]](#AccessEddy4R)
 
