@@ -28,7 +28,7 @@ Content in this page includes:
 
 [[Go back to the top of the page]](#PageTop)
 
-<a name="#Guide"></a>
+<a name="Guide"></a>
 
 # Github developers guide
 
