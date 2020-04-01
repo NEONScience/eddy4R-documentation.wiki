@@ -5,7 +5,7 @@ This page provides guidance to use Git and Github to track your work, as well as
 Content in this page includes:
 
 - [Use GitHub in dockerized Rstudio Server](#Rstudio)
-- [Github developers guide](#GithubDevelopersGuide)
+- [Github developers guide](#Guide)
 - [Adjust functions and workflow templates, and share code](#AdjustFunction)
 - [Additional Docker resources](#DockerResources)
 
@@ -28,7 +28,7 @@ Content in this page includes:
 
 [[Go back to the top of the page]](#PageTop)
 
-<a name="#GithubDevelopersGuide"></a>
+<a name="#Guide"></a>
 
 # Github developers guide
 
