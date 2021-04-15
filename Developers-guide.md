@@ -25,6 +25,7 @@ Content in this page includes:
 
 			git config --global user.email "GITHUB-EMAIL"
 			git config --global user.name "GITHUB-USER"
+			git config --list
 
 [[Go back to the top of the page]](#PageTop)
 
